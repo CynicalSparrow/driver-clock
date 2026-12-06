@@ -12,6 +12,17 @@ The day runs as three countdowns:
 
 Anything that isn't a genuine break counts as duty, so the app works from the break you actually took, not the hour payroll deducts.
 
+## Getting started
+
+Free, no account, and your shifts stay on your phone: nothing is sent anywhere.
+
+1. **Android:** copy this link and paste it into your browser's address bar (tapping it inside another app can leave the download stuck): `https://github.com/CynicalSparrow/driver-clock/releases/latest/download/driver-clock.apk`. Open the downloaded file and allow your browser to install apps when asked. If Play Protect offers to scan it, let it.
+   **iPhone or any browser:** open `https://cynicalsparrow.github.io/driver-clock/` and add it to your home screen.
+2. Open **Settings** and set your own rota: start and finish times, break time and length, and your late-arrival adjustment if you have one (0 if not).
+3. Tap **Clock in** at the start of each shift. The break and the finish countdown take care of themselves.
+4. On Android, allow notifications when asked, then use **Settings → Send a test reminder** to check reminders show on your lock screen.
+5. Now and then, tap **Back up** in the logbook and save the file somewhere safe, such as your cloud storage, in case you lose or replace your phone.
+
 ## Using it
 
 - **Settings**: rota start/finish, break start and length, and optional company-rule warnings (max hours before a break, minimum break length). These warnings never mark a shift as illegal. Only the 11h duty limit does.
