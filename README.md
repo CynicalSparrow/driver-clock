@@ -55,5 +55,3 @@ Most updates arrive by themselves. If you're told there's a new version, paste t
 ---
 
 *Not legal advice. Check the current rules on gov.uk and your employer's policy.*
-
-<sub>[Notes for maintaining the app](MAINTAINING.md)</sub>
