@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Driver Clock</string>
+    <string name="channel_name">Finish-time reminders</string>
+    <string name="channel_desc">Warnings before your legal clock-out time</string>
+</resources>
